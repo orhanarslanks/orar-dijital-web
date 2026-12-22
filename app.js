@@ -5,12 +5,20 @@ db:'ai-studio-android-orarstud-ef0abb90-d9f0-402b-a22c-b21223c6595e',
 owner:'uSACRToTORbaPnZnY6tXZo1YkjA3',
 site:'site_main',
 key:'orar_GmWZvhyluHV4BgURc2PJO2bx',
-webhook:''
+webhook:'',
+defTheme:'dark'
 };
 var root=document.documentElement;
 try{
+var prevDef=localStorage.getItem('orar_theme_def');
+if(prevDef!==CFG.defTheme){
+localStorage.setItem('orar_theme_def',CFG.defTheme);
+localStorage.removeItem('orar_theme');
+root.setAttribute('data-theme',CFG.defTheme);
+}else{
 var saved=localStorage.getItem('orar_theme');
 if(saved)root.setAttribute('data-theme',saved);
+}
 }catch(e){}
 var themeBtn=document.getElementById('themeToggle');
 if(themeBtn){

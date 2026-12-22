@@ -4,11 +4,11 @@
   "description": "Orar Dijital ile hızlı, mobil uyumlu, SEO dostu web siteleri, dijital pazarlama ve marka danışmanlığı hizmetleri.",
   "start_url": "index.html",
   "display": "standalone",
-  "background_color": "#0A0C10",
-  "theme_color": "#E10613",
+  "background_color": "#081226",
+  "theme_color": "#2563EB",
   "icons": [
     {
-      "src": "assets\/media\/logo_1797940682297_f9ed28218a.png",
+      "src": "assets\/brand-logo.png",
       "sizes": "240x240",
       "type": "image\/png"
     }
