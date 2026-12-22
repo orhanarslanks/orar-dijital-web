@@ -6,7 +6,8 @@ owner:'uSACRToTORbaPnZnY6tXZo1YkjA3',
 site:'site_main',
 key:'orar_GmWZvhyluHV4BgURc2PJO2bx',
 webhook:'',
-defTheme:'dark'
+defTheme:'dark',
+ver:'mxyop91t'
 };
 var root=document.documentElement;
 try{
@@ -194,7 +195,16 @@ st.textContent='Mesaj gönderilemedi. Lütfen WhatsApp veya telefon butonundan u
 });
 });
 }
-if(true&&'serviceWorker' in navigator&&location.protocol==='https:'){
-navigator.serviceWorker.register('sw.js').catch(function(){});
+if('serviceWorker' in navigator&&location.protocol==='https:'){
+var metaVer=(document.querySelector('meta[name="orar-build"]')||{}).content||CFG.ver;
+navigator.serviceWorker.addEventListener('message',function(ev){
+if(ev.data&&ev.data.type==='ORAR_UPDATED'&&ev.data.v&&ev.data.v!==metaVer){
+try{
+var rk='orar_rel_'+ev.data.v;
+if(!sessionStorage.getItem(rk)){sessionStorage.setItem(rk,'1');location.reload();}
+}catch(e){}
+}
+});
+navigator.serviceWorker.register('sw.js?v='+encodeURIComponent(CFG.ver),{updateViaCache:'none'}).then(function(reg){reg.update().catch(function(){});}).catch(function(){});
 }
 })();
