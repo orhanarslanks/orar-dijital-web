@@ -30,6 +30,15 @@ btn.addEventListener('click',function(){
 btn.parentElement.classList.toggle('open');
 });
 });
+document.querySelectorAll('.blk-copy-btn[data-copy]').forEach(function(btn){
+btn.addEventListener('click',function(){
+var txt=btn.getAttribute('data-copy')||'';
+if(navigator.clipboard&&txt){navigator.clipboard.writeText(txt).catch(function(){});}
+var old=btn.textContent;
+btn.textContent='Kopyalandı ✓';
+setTimeout(function(){btn.textContent=old;},1800);
+});
+});
 var chips=document.querySelectorAll('.chip[data-filter]');
 var items=document.querySelectorAll('[data-category]');
 chips.forEach(function(ch){
