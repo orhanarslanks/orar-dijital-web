@@ -1,7 +1,7 @@
 :root {
-  --brand: #E10613;
-  --brand-soft: color-mix(in srgb, #E10613 14%, transparent);
-  --accent: #FF4D58;
+  --brand: #059669;
+  --brand-soft: color-mix(in srgb, #059669 14%, transparent);
+  --accent: #064E3B;
   --bg: #F8FAFC;
   --surface: #FFFFFF;
   --surface-alt: #F1F5F9;
