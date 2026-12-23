@@ -7,7 +7,7 @@ site:'site_main',
 key:'orar_GmWZvhyluHV4BgURc2PJO2bx',
 webhook:'',
 defTheme:'dark',
-ver:'my01fgl3'
+ver:'my02lb38'
 };
 var root=document.documentElement;
 try{
@@ -93,7 +93,7 @@ if(true&&prog&&h>0)prog.style.width=Math.min(100,(s/h)*100)+'%';
 if(true&&bt)bt.classList.toggle('show',s>320);
 },{passive:true});
 if(bt)bt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
-if(true){
+if(false){
 var cb=document.getElementById('cookieBanner');
 try{
 if(cb&&!localStorage.getItem('orar_cookie_ok'))cb.classList.add('show');

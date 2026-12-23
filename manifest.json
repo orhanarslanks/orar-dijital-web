@@ -1,14 +1,14 @@
 {
   "name": "Orar Studio",
   "short_name": "Orar Studio",
-  "description": "Orar Dijital ile hızlı, mobil uyumlu, SEO dostu web siteleri, dijital pazarlama ve marka danışmanlığı hizmetleri.",
+  "description": "",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#0A0C10",
   "theme_color": "#E10613",
   "icons": [
     {
-      "src": "assets\/orar-tr-logo.png",
+      "src": "assets\/media\/logo_1798024824084_ee906668cf.png",
       "sizes": "240x240",
       "type": "image\/png"
     }
