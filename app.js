@@ -7,7 +7,7 @@ site:'site_main',
 key:'orar_GmWZvhyluHV4BgURc2PJO2bx',
 webhook:'',
 defTheme:'dark',
-ver:'my02ohfb'
+ver:'my02sdej'
 };
 var root=document.documentElement;
 try{
