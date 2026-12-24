@@ -611,6 +611,20 @@ p { margin: 0; }
   background: #4ADE80;
   box-shadow: 0 0 0 3px rgba(74,222,128,0.28);
 }
+.lc-badge {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #FACC15;
+  color: #111827;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(90deg);
+}
 
 .livechat-panel {
   position: fixed;
@@ -647,7 +661,8 @@ p { margin: 0; }
 }
 .livechat-head-title { font-weight: 800; font-size: 0.98rem; line-height: 1.2; }
 .livechat-head-sub { font-size: 0.78rem; opacity: 0.9; display: flex; align-items: center; gap: 6px; }
-.livechat-close {
+.livechat-head-actions { display: flex; align-items: center; gap: 6px; }
+.livechat-close, .livechat-reset {
   width: 34px;
   height: 34px;
   border-radius: 10px;
@@ -690,6 +705,7 @@ p { margin: 0; }
   color: #FFFFFF;
   border-bottom-right-radius: 4px;
 }
+.lc-msg.pending { opacity: 0.72; }
 .lc-msg-time {
   font-size: 0.7rem;
   opacity: 0.72;
@@ -752,6 +768,7 @@ p { margin: 0; }
   color: var(--muted);
   font-size: 0.76rem;
 }
+.livechat-status.err { color: #EF4444; font-weight: 600; }
 
 @media (max-width: 900px) {
   .desktop-nav { display: none; }
