@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.orar.tr/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.orar.tr/hakkimizda/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.orar.tr/hizmetler/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.orar.tr/projeler/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.orar.tr/iletisim/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://orar.tr/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://orar.tr/hakkimizda/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://orar.tr/hizmetler/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://orar.tr/projeler/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://orar.tr/iletisim/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
